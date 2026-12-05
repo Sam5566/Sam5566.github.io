@@ -11,7 +11,7 @@ const LINKS=[
   {label:'LinkedIn',url:''},
 ];
 const PLACES=[
-  {name:'New Brunswick, New Jersey',lat:40.50,lon:-74.45,items:[['work','Ph.D., Rutgers University, 2023 – now'],['work','Instructor, Rutgers physics, 2023 – 2025'],['collab','Matthew Buckley, David Shih and Ian Pang, Rutgers University',2026]]},
+  {name:'New Brunswick, New Jersey',lat:40.50,lon:-74.45,items:[['work','Ph.D., Rutgers University, 2023 – now'],['work','Instructor, Rutgers physics, 2023 – 2025'],['collab','Matthew Buckley, David Shih, Ian Pang and Agni Purani, Rutgers University',2026]]},
   {name:'Taiwan',lat:24.2,lon:120.9,items:[['work','M.Sc. and research assistant, National Taiwan University, Taipei, 2020 – 2023'],['work','Academia Sinica, Taipei, 2018 – 2019'],['work','B.Sc. and ATLAS group, National Tsing Hua University, Hsinchu, 2016 – 2020'],['talk','Talk, Dec 2025: Inferring DM scales from stellar kinematic distributions in MW-like galaxies. International Joint Workshop on the Standard Model and Beyond, Taipei'],['talk','Talk, Jan 2023: Updated constraints on the GM model and its EWPT and associated GWs. Physical Society of Taiwan Annual Meeting, Kaohsiung'],['collab','Cheng-Wei Chiang, National Taiwan University',2023],['collab','Van Que Tran, National Taiwan University',2019],['collab','Tzu-Chiang Yuan, Academia Sinica',2019],['collab','Pai-Hsien Jennifer Hsu, National Tsing Hua University',2020]]},
   {name:'Seoul, South Korea',lat:37.59,lon:127.05,items:[['collab','Raymundo Ramos, Korea Institute for Advanced Study',2019]]},
   {name:'Eastern China',lat:31.5,lon:119.4,items:[['collab','Yue-Lin Sming Tsai, Purple Mountain Observatory, Nanjing',2019],['collab','Bo-Qiang Lu, Huzhou Normal University',2022]]},
