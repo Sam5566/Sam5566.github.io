@@ -484,7 +484,8 @@ function renderTex(root){if(!root.querySelector('.tex')||!/\$/.test(root.textCon
   if(!r.ok)return;const hits=(await r.json()).hits.hits;if(!hits.length)return;
   const ps=hits.map(fromInspire);
   const merge=(box,make)=>{const old={},manual=[];box.querySelectorAll(':scope > [data-arxiv],:scope > [data-manual]').forEach(n=>n.hasAttribute('data-manual')?manual.push(n):old[n.dataset.arxiv]=n);
-    const items=ps.map(p=>({date:p.date,node:make(p,old[p.arxiv])})).concat(manual.map(n=>({date:n.dataset.date||'',node:n})));
+    const seen=new Set(ps.map(p=>p.arxiv));  // a data-arxiv entry INSPIRE has not indexed yet is kept, sorted by its data-date
+    const items=ps.map(p=>({date:p.date,node:make(p,old[p.arxiv])})).concat(manual.map(n=>({date:n.dataset.date||'',node:n})),Object.entries(old).filter(([k])=>!seen.has(k)).map(([,n])=>({date:n.dataset.date||'',node:n})));
     items.sort((a,b)=>b.date.localeCompare(a.date));box.replaceChildren(...items.map(i=>i.node));return items.length};
   const n=merge(plist,paperLi);plist.querySelectorAll(':scope > .ax > .k').forEach((k,i)=>k.textContent=`[${i+1}]`);
   merge($('#cv-pubs'),cvRow);
